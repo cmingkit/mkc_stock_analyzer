@@ -1,7 +1,13 @@
 {
-  "generatedAt": "2026-12-06T03:43:11.208461",
-  "totalReports": 279,
+  "generatedAt": "2026-12-07T04:02:04.821730",
+  "totalReports": 280,
   "reports": [
+    {
+      "name": "report_20261207_040204.html",
+      "path": "reports/report_20261207_040204.html",
+      "displayDate": "2026/12/07 04:02",
+      "timestamp": "2026-12-07T04:02:04"
+    },
     {
       "name": "report_20261206_034311.html",
       "path": "reports/report_20261206_034311.html",
